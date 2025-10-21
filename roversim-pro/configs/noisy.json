@@ -1,0 +1,7 @@
+{
+  "obstacles": [[8, 4], [12, 8], [6, 12], [15, 6], [10, 15]],
+  "sensor_range": 10,
+  "noise_std": 1.5,
+  "rover_speed": 1.0,
+  "detection_threshold": 5.0
+}

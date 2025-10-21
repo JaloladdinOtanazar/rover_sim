@@ -1,0 +1,14 @@
+# No dependencies required - pure Python stdlib
+# 
+# RoverSim Pro uses only Python standard library modules:
+# - math (trigonometry)
+# - random (Gaussian noise)
+# - json (configuration files)
+# - csv (telemetry logging)
+# - time (timestamps)
+# - argparse (CLI interface)
+# - pathlib (cross-platform file handling)
+# - collections (deque for position history)
+#
+# Optional visualization script (plot_path.py) requires:
+# matplotlib>=3.0.0
